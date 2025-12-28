@@ -1,3 +1,622 @@
-/* #minion {
-	padding-top: 40px;
-} */
+#minion {
+  padding-top: 40px;
+}
+
+.minion-hea {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding-bottom: 20px;
+  h1 {
+    font-size: 30px;
+    font-weight: 700;
+  }
+  a {
+    color: rgba(255, 255, 255, 0.668);
+    font-size: 15px;
+    border-bottom: 1px solid #ffffff53;
+    font-weight: 100;
+    transition: 0.3s;
+  }
+  a:hover {
+    color: white;
+    border-bottom: 1px solid blue;
+  }
+}
+
+.minion-cart-img {
+  width: 250px;
+  height: 250px;
+  color: white;
+  position: relative;
+  display: flex;
+  img {
+    width: 250px;
+    border-radius: 20px;
+    transition: 0.3s;
+  }
+  h2 {
+    background: black;
+    border-radius: 15px;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+  }
+  h1 {
+    position: absolute;
+    background: black;
+    left: 50px;
+    padding: 7px 20px;
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    bottom: 10px;
+    border: none;
+    font-weight: 600;
+  }
+  .minion-buttn {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.minion-text {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+  padding: 20px 10px 10px 10px;
+  h1 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #eee6e6;
+  }
+  button {
+    border: none;
+    border-radius: 20px;
+    padding: 7px 18px;
+    font-size: 9px;
+    background: blue;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: darkblue;
+  }
+}
+
+.minion-text2 {
+  display: flex;
+  font-size: 10px;
+  gap: 15px;
+  align-items: center;
+  padding: 0 5px;
+  justify-content: space-around;
+  img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+}
+
+.minion-text3 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-right: 30px;
+  h6 {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 3px;
+    margin-right: 60px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+    margin-right: 20px;
+  }
+}
+
+.minion-text4 {
+  text-align: right;
+  h6 {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 3px;
+  }
+  h2 {
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+  }
+}
+
+.minion {
+  background: #2a2d3a;
+  width: 290px;
+  padding: 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+  animation: fadeIn 1.5s ease;
+}
+
+.minion:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 255, 0.3);
+}
+
+.minion:hover .minion-buttn {
+  animation: rotate 1s linear infinite;
+}
+
+.minion-cart-img1 {
+  width: 250px;
+  height: 250px;
+  color: white;
+  position: relative;
+  display: flex;
+  img {
+    width: 250px;
+    border-radius: 20px;
+    transition: 0.3s;
+  }
+  h2 {
+    background: black;
+    border-radius: 15px;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+  }
+  h1 {
+    position: absolute;
+    background: black;
+    left: 60px;
+    padding: 7px 20px;
+    border-radius: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+    gap: 8px;
+    bottom: 11px;
+  }
+  h4 {
+    position: absolute;
+    bottom: 120px;
+    left: 50px;
+    background: white;
+    color: black;
+    padding: 15px 40px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .minion-buttn {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.minion-text5 {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+  padding: 20px 10px 10px 10px;
+  h1 {
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  button {
+    border: none;
+    border-radius: 20px;
+    padding: 7px 18px;
+    font-size: 9px;
+    background: blue;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: darkblue;
+  }
+}
+
+.minion-text6 {
+  display: flex;
+  font-size: 10px;
+  gap: 15px;
+  align-items: center;
+  padding: 0 5px;
+  img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+}
+
+.minion-text7 {
+  h6 {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 3px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+  }
+}
+
+.minion-text8 {
+  text-align: right;
+  h6 {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 3px;
+    margin-left: 40px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+  }
+}
+
+.minion1 {
+  background: #2a2d3a;
+  width: 290px;
+  padding: 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+  animation: fadeIn 2s ease;
+}
+
+.minion1:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 255, 0.3);
+}
+
+.minion1:hover .minion-buttn {
+  animation: rotate 1s linear infinite;
+}
+
+#minion .container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.minion-hea {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding-bottom: 20px;
+}
+
+.minion-cart-img2 {
+  width: 250px;
+  height: 250px;
+  color: white;
+  position: relative;
+  display: flex;
+  img {
+    width: 250px;
+    border-radius: 20px;
+    transition: 0.3s;
+  }
+  h2 {
+    background: black;
+    border-radius: 15px;
+    padding: 7px 20px;
+    display: flex;
+    gap: 5px;
+    font-size: 13px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+  }
+  h1 {
+    position: absolute;
+    background: black;
+    left: 50px;
+    padding: 7px 20px;
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    bottom: 11px;
+  }
+  .minion-buttn {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.minion-text9 {
+  display: flex;
+  gap: 37px;
+  align-items: center;
+  padding: 20px 10px 10px 10px;
+  h1 {
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  button {
+    border: none;
+    border-radius: 20px;
+    padding: 7px 18px;
+    font-size: 9px;
+    background: blue;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: darkblue;
+  }
+}
+
+.minion-text10 {
+  display: flex;
+  font-size: 10px;
+  gap: 15px;
+  align-items: center;
+  padding: 0 5px;
+  img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+}
+
+.minion-text11 {
+  h6 {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 3px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+  }
+}
+
+.minion-text12 {
+  text-align: right;
+  h6 {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 3px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+  }
+}
+
+.minion2 {
+  background: #2a2d3a;
+  width: 290px;
+  padding: 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+  animation: fadeIn 2.5s ease;
+}
+
+.minion2:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 255, 0.3);
+}
+
+.minion2:hover .minion-buttn {
+  animation: rotate 1s linear infinite;
+}
+
+.minion-cart-img3 {
+  width: 250px;
+  height: 250px;
+  color: white;
+  position: relative;
+  display: flex;
+  img {
+    width: 250px;
+    border-radius: 20px;
+    transition: 0.3s;
+  }
+  h2 {
+    background: black;
+    border-radius: 15px;
+    padding: 7px 20px;
+    display: flex;
+    font-size: 13px;
+    gap: 5px;
+    align-items: center;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+  }
+  h1 {
+    position: absolute;
+    background: black;
+    left: 65px;
+    padding: 7px 20px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    bottom: 11px;
+  }
+  .minion-buttn {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.minion-text13 {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 20px 10px 10px 10px;
+  h1 {
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  button {
+    border: none;
+    border-radius: 20px;
+    padding: 7px 18px;
+    font-size: 9px;
+    background: blue;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: darkblue;
+  }
+}
+
+.minion-text14 {
+  display: flex;
+  font-size: 10px;
+  gap: 15px;
+  align-items: center;
+  padding: 0 5px;
+  img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+}
+
+.minion-text15 {
+  h6 {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 3px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+  }
+}
+
+.minion-text16 {
+  text-align: right;
+  h6 {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 3px;
+    margin-left: 20px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+  }
+}
+
+.minion3 {
+  background: #2a2d3a;
+  width: 290px;
+  padding: 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+  animation: fadeIn 3s ease;
+}
+
+.minion3:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 255, 0.3);
+}
+
+.minion3:hover .minion-buttn {
+  animation: rotate 1s linear infinite;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.minion-knopka {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 200px;
+}
+
+.minion-knopka img {
+  max-width: 200px;
+  animation: bounce 2s infinite;
+}
+
+.minion-knopka img:hover {
+  animation: none;
+  transform: scale(1.1);
+}

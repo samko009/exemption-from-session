@@ -1,0 +1,136 @@
+.people {
+  .images-people {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+  }
+  .img-people {
+    img {
+      border-radius: 30px;
+      width: 100px;
+      height: 100px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    &:hover img {
+      transform: scale(1.1);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+  }
+  .seller {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0 20px 0;
+    animation: fadeInDown 0.6s ease;
+  }
+  h1 {
+    color: aliceblue;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 30px;
+    animation: fadeIn 0.8s ease;
+  }
+  span {
+    color: gray;
+    font-size: 10px;
+  }
+  img {
+    width: 100px;
+    background-color: black;
+  }
+  h6 {
+    color: white;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: color 0.3s ease;
+  }
+  .icon-str {
+    margin-right: 10px;
+    margin-top: 50px;
+    font-size: 25px;
+    border: solid 1px #828282;
+    border-radius: 50px;
+    padding: 10px;
+    color: #828282;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  .ico {
+    margin-right: 10px;
+  }
+  .icon-str:hover {
+    border: solid 1px white;
+    color: white;
+    transform: scale(1.15);
+  }
+}
+
+.img-people,
+.img-people1,
+.img-people2,
+.img-people3,
+.img-people4,
+.img-people5,
+.img-people6,
+.img-people7,
+.img-peoplee {
+  position: relative;
+  transition: transform 0.3s ease;
+
+  img {
+    border-radius: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  ion-icon {
+    position: absolute;
+    width: 70px;
+    height: 30px;
+    bottom: 38px;
+    color: blue;
+    left: 60px;
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+
+  &:hover {
+    transform: translateY(-5px);
+
+    img {
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    ion-icon {
+      transform: scale(1.2);
+      color: #0066ff;
+    }
+  }
+}
+
+.img-people {
+  animation: fadeInUp 0.5s ease 0.1s backwards;
+}
+.img-people1 {
+  animation: fadeInUp 0.5s ease 0.2s backwards;
+}
+.img-people2 {
+  animation: fadeInUp 0.5s ease 0.3s backwards;
+}
+.img-people3 {
+  animation: fadeInUp 0.5s ease 0.4s backwards;
+}
+.img-people4 {
+  animation: fadeInUp 0.5s ease 0.5s backwards;
+}
+.img-people5 {
+  animation: fadeInUp 0.5s ease 0.6s backwards;
+}
+.img-people6 {
+  animation: fadeInUp 0.5s ease 0.7s backwards;
+}
+.img-people7 {
+  animation: fadeInUp 0.5s ease 0.8s backwards;
+}
+.img-peoplee {
+  animation: fadeInUp 0.5s ease 0.9s backwards;
+}

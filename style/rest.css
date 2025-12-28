@@ -1,9 +1,9 @@
 *,
 *::before,
 *::after {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html,
@@ -88,12 +88,12 @@ time,
 mark,
 audio,
 video {
-	margin: 0;
-	padding: 0;
-	border: 0;
-	font: inherit;
-	font-size: 100%;
-	vertical-align: baseline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
 }
 
 article,
@@ -108,48 +108,48 @@ main,
 menu,
 nav,
 section {
-	display: block;
+  display: block;
 }
 
 ol,
 ul {
-	list-style: none;
+  list-style: none;
 }
 
 blockquote,
 q {
-	quotes: none;
+  quotes: none;
 }
 blockquote::before,
 blockquote::after,
 q::before,
 q::after {
-	content: '';
+  content: "";
 }
 
 table {
-	border-collapse: collapse;
-	border-spacing: 0;
+  border-collapse: collapse;
+  border-spacing: 0;
 }
 
 button,
 input,
 select,
 textarea {
-	font: inherit;
-	border: none;
-	outline: none;
-	cursor: pointer;
+  font: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
 }
 
 a {
-	text-decoration: none;
-	color: inherit;
-	cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
 }
 
 li {
-	list-style: none;
+  list-style: none;
 }
 
 img,
@@ -157,17 +157,18 @@ picture,
 video,
 canvas,
 svg {
-	display: block;
-	max-width: 100%;
+  display: block;
+  max-width: 100%;
 }
 
 .container {
-	width: 100%;
-	max-width: 1280px;
-	margin: 0 auto;
-	padding: 10px 20px;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 10px 20px;
 }
 body {
-	background: #12121d;
-	font-family: 'Montserrat', sans-serif;
+  background: #12121d;
+  font-family: "Montserrat", sans-serif;
+  overflow-x: hidden;
 }
