@@ -162,6 +162,7 @@ svg {
 }
 
 .container {
+<<<<<<< HEAD
   width: 100%;
   max-width: 1280px;
   margin: 0 auto;
@@ -171,4 +172,14 @@ body {
   background: #12121d;
   font-family: "Montserrat", sans-serif;
   overflow-x: hidden;
+=======
+	width: 100%;
+	max-width: 90%;
+	margin: 0 auto;
+}
+body {
+	background: #12121d;
+	font-family: 'Montserrat', sans-serif;
+	overflow-x: hidden;
+>>>>>>> 7a6e29cf310fc2c1dd0e40beb09edc06c8c30105
 }
